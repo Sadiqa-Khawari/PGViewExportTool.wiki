@@ -27,4 +27,4 @@ Sovellus koostuu seuravista tiedostoista ja hakemistoista:
 |---|---|
 `exportTool.py` | Varsinainen sovellus
 `exportTool.ui` | Sovelluksen käyttöliittymän qml-pohjainen käyttöliittymä
-`exportTool_ui.py | Käyttöliittymä python-kielellä
+`exportTool_ui.py` | Käyttöliittymä python-kielellä
