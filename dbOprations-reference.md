@@ -3,12 +3,27 @@
  
 | Luokka | Käyttötarkoitus |
 |---|---|
+`DbCaonnectio` | Muodostaa yhteyden tietokantaan ja mahdollistaa datan CRUD-operaatiot (Create, Read, Update)
+
 
 ## xxx-luokka
-Luokkablaa, blaa, blaa
+Luokan avulla yhteysolio, jonko metodien avulla voidaan lisätä, lukea, muokata ja poistaa tietoja tietokannan tauluista.
 
 ### Muodostin
 
+Konstruktorimetodi `dbconnection = DbConnection(settingsDictionary)`, jossa _settingDictinary_ on tietokannan yhteysmerkkijonoon tarvittavat tiedot avain-arvo-pareina.
+
+Esimerkki:
+
+`` python
+    settingsDictionary = {'server': 'localhost',
+                      'port': '5433',
+                      'database': 'testaus',
+                      'userName': 'postgres',
+                      'password': 'Q2werty'}
+    dbconnection = DbConnection(settingsDictionary)
+    
+```
 
 ### Ominaisuudet
 
