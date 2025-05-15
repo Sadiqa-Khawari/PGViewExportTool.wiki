@@ -15,7 +15,7 @@ Konstruktorimetodi `dbconnection = DbConnection(settingsDictionary)`, jossa _set
 
 Esimerkki:
 
-`` python
+```python
     settingsDictionary = {'server': 'localhost',
                       'port': '5433',
                       'database': 'testaus',
