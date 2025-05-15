@@ -38,3 +38,10 @@ Palvelimen nimenä `server` voi käyttää palvelimen nimeä tai IP-osoitetta.
 
 ### Metodit
 
+Luokasta muodostetuilla olioilla on seuraavat metodit
+
+| Metodi | Käyttötarkoitus |
+|---|---|
+* `addToTable(self, table: str, data: dict) -> None` :Lisää tauluun _table_ tiedot sanakirjasta _dict_
+* `def readAllColumnsFromTable(self, table: str) -> list | None : Lukee taulun table kaikkien sarakkeiden tiedot
+
