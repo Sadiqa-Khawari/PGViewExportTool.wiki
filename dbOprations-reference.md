@@ -95,9 +95,9 @@ cursor.execute(sqlClause, (data,))
 ```
 Seuraavassa esimerkissä päivitetään auton kuva auto-taulussa, jonka rekisterinumero on XYZ-123. Auton kuva on luettu muuttujaan pictureData
 
-´´´python
+```python
 numberPlate = 'XYZ-123'
 dbConnection3 = dbOperations.DbConnection(settingsDictionary)
 dbConnection3.updateBinaryField('auto', 'kuva', 'rekisterinumero', f"'{numberPlate}'", pictureData)
-´´´
+```
 Huomaa, että esimerkissä rekisterinumeron pitää olla SQL-merkkijono, jossa on puolilainausmerkit.
